@@ -71,7 +71,7 @@ A full-stack platform for connecting alumni through **profiles, messaging, event
 
 ## 📫 Contact
 📧 Email: adesojiabdulrahmon0@gmail.com  
-📍 Location: Osun State, Nigeria  
+📍 Location: Manchester, United Kingdom 
 
 ---
 
