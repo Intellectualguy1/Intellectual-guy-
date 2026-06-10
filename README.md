@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Gbadamosi Adesoji Abdulrahmon
+# 👋 Hi, I'm Adesoji Abdulrahmon
 
 🎓 Computer Science Graduate (B.Sc) — **CGPA: 3.78**  
 🔐 Cybersecurity Enthusiast | 🤖 AI & NLP Developer | 💻 Full-Stack Developer  
