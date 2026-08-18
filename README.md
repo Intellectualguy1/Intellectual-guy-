@@ -30,7 +30,7 @@ A bidirectional **Hausa–English and English–Hausa translation system** built
 - Bidirectional translation  
 - Attention-based Seq2Seq model  
 - BLEU score evaluation  
-- 6000+ bilingual sentence pairs  
+- 50000+ bilingual sentence pairs  
 - Streamlit web interface  
 
 **Tech:** Python, TensorFlow/Keras, NLP, Streamlit  
